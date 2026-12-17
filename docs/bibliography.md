@@ -46,4 +46,4 @@ This technical article explains how RoomPlan represents room layouts and recogni
 
 The environmental literature frames what opportunities the design should investigate. The landing study limits what may be inferred from a geometric path. RoomPlan offers a representation of the setting. The capstone’s contribution is to investigate how these concerns can meet in an inspectable, adjustable furniture-design workflow.
 
-Specific furniture-product precedents and the course’s Forms of Practice terminology should be added from the final-review materials once those are available.
+Furniture and customization precedents— IKEA, Pickawood, and a representative Etsy custom-size listing—are compared in Section F of the main page. The design-method categories follow the course-table row supplied by Nicole.

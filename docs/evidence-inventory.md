@@ -16,3 +16,9 @@ Prepared 2026-12-17 from existing capstone workspace files. The source experimen
 Additional narrative evidence: Experiment02/README.md; output/gh-panel-shell-v01/README.txt; output/castle-kit-list-v04/README.txt; output/site-layout-generator-v03/README.txt; output/shared-parameter-register-v01/parameter-register.json.
 
 The parameter register is an earlier snapshot. Its incomplete-status descriptions are not substituted for the later experiments’ documented status. Raw room data, complete Grasshopper definitions, and execution scripts are not included in this documentation-only first release. This repository therefore does not yet reproduce the computational experiments.
+
+## Final-review and course-table alignment
+
+- The user supplied the [KITKIT Figma deck](https://www.figma.com/deck/Y3CMcFbqJuewkejhJFV0bh). Slide 7 (node 3:166) was read and exported unchanged as assets/storyboard.png on December 17, 2026. Its conceptual images illustrate the proposed experience. The main-page sequence now matches this slide.
+- The supplied course-table screenshot establishes the KITKIT title and the five design-method classifications used in Section D. No unprovided column headings were inferred.
+- IKEA and Etsy are present in the deck’s market-research slide. Pickawood was added at the user’s request, interpreting “pikawood” as the made-to-measure furniture configurator. PetsoOriginalStore is a sourced representative of the Etsy custom-store category, selected for its explicit individual-size option.

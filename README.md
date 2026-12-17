@@ -1,9 +1,9 @@
-# Cat Furniture, Situated
-### From room scans to adaptable furniture for shared human–cat homes
+# KITKIT: Spatially Adaptive Cat Furniture
+### A room-informed configurator for shared human–cat homes
 
 **Nicole Lu · Columbia GSAPP · Computational Design Practices · Fall 2026**
 
-*Working title. Capstone research documentation, prepared for Colloquium 2 / Review 3: Propose.*
+*Capstone research documentation · Colloquium 2 / Review 3: Propose.*
 
 ![Three furniture configurations within the same corner constraints](assets/corner-configurations.png)
 
@@ -11,7 +11,7 @@
 
 ## A. Project Brief
 
-This project investigates how room scanning and rule-based modular design can help people adapt cat furniture to the spatial constraints of their homes while making room for feline movement, retreat, and rest.
+KITKIT proposes a spatially adaptive cat furniture configurator that translates room geometry and feline activity needs into furniture configurations for underused spaces while preserving human circulation.
 
 **Research question:** How can a computational workflow negotiate between available domestic space, human circulation, and the spatial needs of an individual cat?
 
@@ -33,9 +33,9 @@ This approach makes rejected conditions and design assumptions inspectable. It d
 
 ## D. Design Methods
 
-The primary design approach is problem solving, supported by research through making and comparative prototyping. It also critically examines whose movement and spatial needs are prioritized within a shared home. Rather than beginning with a single furniture silhouette, the investigation develops relationships among place, modular components, and possible uses. Shape families are tested through variations in size, openings, assembly order, and placement. Comparing alternatives helps distinguish a visually appealing arrangement from one that can satisfy the specific geometric checks implemented in the prototype.
+KITKIT follows a **problem-solving** approach and an **infrastructural / tool-making** form of practice, as identified in the course practice table. The design problem is how cat furniture can accommodate feline activities within constrained domestic spaces while preserving human circulation. Rather than resolving this through one fixed furniture object, the project develops an adaptable design system: a parametric element kit, assembly rules, spatial constraints, and checks that can be reused across configurations.
 
-The proposed design practice is a collaboration between a person interpreting their home and computational tools that expose constraints and alternatives. The person remains responsible for correcting the scan, identifying important routes, and interpreting their cat’s observed preferences. Feline environmental research informs the kinds of opportunities to provide, such as retreat and elevated resting places; it does not automatically supply dimensional thresholds for every cat. Physical making and observation are needed to revise the rules. The intended outcome is an adaptable design process, supported by a documented kit of parts and transparent checks.
+**Generating / predicting** describes producing candidate configurations and anticipating their geometric fit and route connectivity under explicit assumptions. **Mapping / analysing** describes translating room scans into structured geometry, identifying obstacles and circulation, and examining candidate placement zones. **Tool-making / automating** describes encoding these operations into a configurator that supports adjustment, regeneration, and comparison. The current experiments automate portions of geometry generation and checking; the integrated interface and ranking remain under development. This practice makes design decisions inspectable and revisable by owners, designers, and makers. Physical prototyping and observations of use will test whether the encoded assumptions support the intended activities.
 
 ## E. System Diagram
 
@@ -53,15 +53,25 @@ flowchart LR
 
 ## F. Precedents
 
-**RoomPlan — computational precedent.** [Apple’s parametric room representation](https://machinelearning.apple.com/research/roomplan) informs the use of semantic room geometry as a design input. The capstone extends that representation toward placement zones and furniture relationships; scanning alone does not describe occupants’ routines or feline needs.
+### IKEA — predefined furniture systems and domestic pet products
 
-**Hiding-box study — spatial-use precedent.** [van der Leij et al. (2019)](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0223492) investigates hiding opportunities in a shelter setting. It informs the inclusion of retreat spaces, while this project investigates adaptable arrangements in homes rather than the study’s intervention and setting.
+[IKEA’s UTSÅDD collection](https://www.ikea.com/global/en/stories/design/utsadd-pet-collection-240321/) organizes pet products around eating, sleeping, playing, and hiding. It is relevant to KITKIT because it treats pet furniture as part of everyday domestic life. The project’s market-research slide also identifies the limits of customization within predefined product systems. KITKIT investigates a different starting point: using room geometry and circulation constraints to generate and check alternative furniture configurations. This is a comparison of design approaches, not a claim about every IKEA product or planning tool.
 
-**Feline environmental needs — design framework.** [The AAFP/ISFM guidelines](https://journals.sagepub.com/doi/10.1177/1098612X13477537) inform the distinction between resting, retreat, and movement opportunities. This project translates those concerns into adjustable spatial relationships; the guidelines do not validate the prototype’s dimensions.
+### Pickawood — made-to-measure configuration
 
-*These are documented technical and research precedents. The specific precedents analyzed in class still need to be reconciled with the final-review materials.*
+[Pickawood’s furniture configurator](https://www.pickawood.com/eu/configurator) lets customers specify dimensions and select features within furniture categories. It provides a precedent for translating adjustable parameters into a comprehensible customer-facing design process. KITKIT extends this configurator approach toward feline activity requirements, room-derived placement constraints, and relationships among multiple furniture elements. Its intended contribution is to help formulate and compare configurations for a setting, alongside dimensional customization.
+
+### Etsy custom furniture — maker-mediated personalization
+
+A representative example is [PetsoOriginalStore’s custom-size cat house](https://www.etsy.com/listing/1387452260/modern-cat-house-with-changeable), whose listing invites customers to send desired dimensions for an individual-size order. This offers a precedent for adapting fabrication to a particular customer. KITKIT addresses an earlier decision in that process: helping a person identify suitable space, explore configurations, and understand checks before specifying the furniture they want made. This listing illustrates a custom-order workflow; it does not represent all Etsy sellers or imply that makers cannot offer design advice.
+
+Together, these precedents frame three approaches—predefined products, parametric customization, and maker-led custom orders. KITKIT investigates how spatial analysis and feline activity requirements can inform the configuration process itself. Environmental and technical research is documented separately in [the bibliography](docs/bibliography.md).
 
 ## G. Sequence of Steps / Storyboard
+
+![KITKIT six-step user journey from the final-review Figma deck](assets/storyboard.png)
+
+*Existing USER JOURNEY slide from the [final-review deck](https://www.figma.com/deck/Y3CMcFbqJuewkejhJFV0bh), slide 7. These conceptual interface and scenario illustrations communicate the intended experience; they do not document a fully implemented application. The original slide’s progress labels are retained. Ranking and AR remain proposed in the deck’s system-architecture note.*
 
 **Audience:** people sharing space with indoor cats, with designers or makers supporting customization and fabrication. The proposed experience is a guided interface that combines a room plan, placement zones, adjustable 3D furniture candidates, and check results. The current prototypes use separate Python and Grasshopper tools; the integrated interface is not yet built.
 
@@ -69,10 +79,10 @@ flowchart LR
 | --- | --- | --- | --- |
 | 1. Scan | Capture the room and check missing or inaccurate geometry. | Produce a room representation. | RoomPlan-based input used in the zoning experiment. |
 | 2. Confirm space | Mark important routes, uncertain areas, and a preferred location. | Display candidate placement zones under selected assumptions. | Python zoning prototype; room-specific setup is manual. |
-| 3. Describe needs | Record the cat’s dimensions, mobility, and observed preferences. | Translate a profile into explicit design requirements. | Proposed; individual calibration remains open. |
-| 4. Compare | Review alternative arrangements. | Generate and check candidate assemblies. | Grasshopper kit editor and limited site generator. |
+| 3. Set needs and limits | Record cat size, mobility, preferences, and keep-clear areas. | Translate the inputs into design requirements. | Proposed; individual calibration remains open. |
+| 4. Review ranked options | Compare the system’s suggested furniture arrangements. | Display alternatives and their evaluation. | Candidate generation demonstrated; ranking proposed. |
 | 5. Adjust | Change a module, relationship, or site parameter. | Regenerate geometry and report implemented checks. | Demonstrated within the Grasshopper experiments. |
-| 6. Make and evaluate | Review a physical mock-up, then observe use and revise. | Feed measurements and findings back into the design. | Planned. AR preview is also a future interface possibility. |
+| 6. Preview with AR | View the selected configuration at room scale. | Place the design in a live camera view. | Proposed integration; the storyboard illustrates the intended preview. |
 
 ## H. Proof of Concept
 
@@ -145,7 +155,7 @@ See [the annotated bibliography](docs/bibliography.md) for four references alrea
 
 ## L. Final Review Slide Deck
 
-The final-review slide-deck link has not yet been supplied.
+[View the KITKIT final-review presentation in Figma Slides](https://www.figma.com/deck/Y3CMcFbqJuewkejhJFV0bh). The deck includes the existing user journey, market research, system architecture, scanning and zoning studies, form evolution, assembly logic, site adaptation, and regeneration tests.
 
 ## Next semester: Design in Action
 
@@ -162,4 +172,4 @@ The final-review slide-deck link has not yet been supplied.
 - [Evidence inventory](docs/evidence-inventory.md)
 - [Submission requirements audit](docs/submission-checklist.md)
 
-This repository is the project documentation draft. It has not yet been integrated into the course website. The final-review slide-deck link, final title, and additional physical-process media remain to be supplied.
+This repository is the project documentation draft. It has not yet been integrated into the course website. The final-review presentation is linked above. Additional physical-process media can be added as prototypes are fabricated and evaluated.
