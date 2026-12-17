@@ -26,3 +26,8 @@ The parameter register is an earlier snapshot. Its incomplete-status description
 ## Website visual source
 
 The website uses Inter and the presentation colors: #28242D, #E9D591, #2B3F59, #E6B0AA, #F3EFE5, and #C0BDB7. Hero, scan, assembly, regeneration, and individual storyboard images were exported from the supplied Figma presentation. The original sequence is preserved from Problem through Experiments 01–06 and Next Steps. The closing Thank You slide and its cat image are excluded. The circulation comparison displays recorded scenario values, not a running design solver.
+
+
+## Website visual coverage — December 17, 2026
+
+All 41 visible image items from review slides 1–15 are embedded in their corresponding website sections. The original system diagram is included as an expandable image. The six storyboard panels are simultaneously visible in a grid. Slide 11 includes all eight images and its three stages. Grasshopper input and checking screenshots appear beside the corresponding experiments. Slide 16 (closing thank-you image) is intentionally excluded. Asset provenance is recorded in `deck-image-inventory.json`.
