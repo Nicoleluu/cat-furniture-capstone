@@ -22,3 +22,7 @@ The parameter register is an earlier snapshot. Its incomplete-status description
 - The user supplied the [KITKIT Figma deck](https://www.figma.com/deck/Y3CMcFbqJuewkejhJFV0bh). Slide 7 (node 3:166) was read and exported unchanged as assets/storyboard.png on December 17, 2026. Its conceptual images illustrate the proposed experience. The main-page sequence now matches this slide.
 - The supplied course-table screenshot establishes the KITKIT title and the five design-method classifications used in Section D. No unprovided column headings were inferred.
 - IKEA and Etsy are present in the deck’s market-research slide. Pickawood was added at the user’s request, interpreting “pikawood” as the made-to-measure furniture configurator. PetsoOriginalStore is a sourced representative of the Etsy custom-store category, selected for its explicit individual-size option.
+
+## Website visual source
+
+The website uses Inter and the presentation colors: #28242D, #E9D591, #2B3F59, #E6B0AA, #F3EFE5, and #C0BDB7. Hero, scan, assembly, regeneration, and individual storyboard images were exported from the supplied Figma presentation. The original sequence is preserved from Problem through Experiments 01–06 and Next Steps. The closing Thank You slide and its cat image are excluded. The circulation comparison displays recorded scenario values, not a running design solver.

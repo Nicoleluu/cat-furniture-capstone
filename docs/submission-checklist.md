@@ -20,7 +20,7 @@ Reviewed against the supplied Colloquium 2 / Review 3 requirements on December 1
 ## Submission logistics
 
 - Project title follows the supplied course-table row: KITKIT: Spatially Adaptive Cat Furniture.
-- This repository is a private documentation draft; GitHub Pages is not deployed.
+- This repository is public. The project website is deployed from main at https://nicoleluu.github.io/cat-furniture-capstone/.
 - The course brief separately requires the individual page to be merged into the course website main branch, with a homepage project image, by December 21. This independent repository does not complete that step.
 - The original room scan and complete experiment source files are not included in this documentation-only release.
 - Experiment images are digital outputs. The storyboard is an existing conceptual illustration of the intended interface and experience, not evidence of a completed application or observed animal use.

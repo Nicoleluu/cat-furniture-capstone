@@ -1,6 +1,8 @@
 # KITKIT: Spatially Adaptive Cat Furniture
 ### A room-informed configurator for shared human–cat homes
 
+**[Read the project website](https://nicoleluu.github.io/cat-furniture-capstone/)**
+
 **Nicole Lu · Columbia GSAPP · Computational Design Practices · Fall 2026**
 
 *Capstone research documentation · Colloquium 2 / Review 3: Propose.*
