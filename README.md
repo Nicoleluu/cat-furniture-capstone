@@ -9,13 +9,13 @@
 
 *Digital configuration study: an earlier arrangement and two corner variants. Red curves visualize sampled movement paths; they are geometric approximations, not observed cat trajectories. The column diameter is assumed.*
 
-## Project brief
+## A. Project Brief
 
 This project investigates how room scanning and rule-based modular design can help people adapt cat furniture to the spatial constraints of their homes while making room for feline movement, retreat, and rest.
 
 **Research question:** How can a computational workflow negotiate between available domestic space, human circulation, and the spatial needs of an individual cat?
 
-## Project description
+## B. Project Description
 
 A cat tree may fit within a room’s dimensions while still blocking a route, facing its entrance toward an obstacle, or offering platforms that do not connect into a usable sequence. This project treats cat furniture as part of a shared domestic environment. It asks how the relationship between a room, its occupants, and a modular furniture system can become explicit and adjustable during design.
 
@@ -23,7 +23,7 @@ The proposed workflow begins with a room scan, identifies potential placement ar
 
 The current proof of concept consists of separate zoning and Grasshopper experiments. These demonstrate parts of the proposed workflow, rather than a completed consumer application. The next stage is to connect these parts, calibrate their assumptions, and evaluate physical prototypes.
 
-## Computational methods
+## C. Computational Methods
 
 The project combines geometric reasoning, parametric modeling, and graph-based relationships. In the zoning experiment, room geometry is projected onto a floor plane. Object footprints, wall clearances, possible door swings, and uncertain scan regions become explicit exclusion areas. A grid-based path search establishes assumed human access routes; changing the reserved route width reveals how circulation assumptions affect the remaining placement areas.
 
@@ -31,34 +31,39 @@ Furniture is generated from parameters rather than scaled as a finished model. S
 
 This approach makes rejected conditions and design assumptions inspectable. It does not currently optimize every possible configuration or automatically connect the room scan to the Grasshopper generator.
 
-## Design methods
+## D. Design Methods
 
-The project uses research through making, comparative prototyping, and situated problem solving. Rather than beginning with a single furniture silhouette, the investigation develops relationships among place, modular components, and possible uses. Shape families are tested through variations in size, openings, assembly order, and placement. Comparing alternatives helps distinguish a visually appealing arrangement from one that can satisfy the specific geometric checks implemented in the prototype.
+The primary design approach is problem solving, supported by research through making and comparative prototyping. It also critically examines whose movement and spatial needs are prioritized within a shared home. Rather than beginning with a single furniture silhouette, the investigation develops relationships among place, modular components, and possible uses. Shape families are tested through variations in size, openings, assembly order, and placement. Comparing alternatives helps distinguish a visually appealing arrangement from one that can satisfy the specific geometric checks implemented in the prototype.
 
 The proposed design practice is a collaboration between a person interpreting their home and computational tools that expose constraints and alternatives. The person remains responsible for correcting the scan, identifying important routes, and interpreting their cat’s observed preferences. Feline environmental research informs the kinds of opportunities to provide, such as retreat and elevated resting places; it does not automatically supply dimensional thresholds for every cat. Physical making and observation are needed to revise the rules. The intended outcome is an adaptable design process, supported by a documented kit of parts and transparent checks.
 
-## System diagram
+## E. System Diagram
 
 ```mermaid
-flowchart TD
-    A[Room scan and measured corrections] --> B[Floor geometry and exclusion areas]
-    H[Human routes and uncertainty regions] --> B
-    B --> C[Candidate placement zones]
-    C -. Planned transfer .-> D[Selected site constraints]
-    P[Cat profile and use requirements] -. Calibration needed .-> E[Design parameters]
-    D --> F[Rule-based furniture configurations]
-    E --> F
-    K[Parametric module library] --> F
-    F --> G[Geometry, contact, entrance and sampled route checks]
-    G --> I[Compare and revise candidates]
-    I --> F
-    I -. Next semester .-> J[Physical prototype and observation]
-    J -. Revise assumptions .-> E
+flowchart LR
+    A[Room scan + human routes] --> B[Candidate placement zones]
+    B -. Planned integration .-> C[Selected site + cat requirements + module library]
+    C --> D[Generate and check configurations]
+    D --> E[Compare and adjust furniture]
+    E --> D
+    E -. Next stage .-> F[Build and observe]
 ```
 
-*Solid arrows describe relationships within the existing experiments. Dotted arrows identify integration or validation still to be completed. The zoning and site-generation experiments are not yet one automated pipeline.*
+*The diagram summarizes the proposed workflow. Zoning and furniture generation currently run as separate experiments; the transfer between them and individual cat calibration remain to be completed.*
 
-## Intended sequence of use / storyboard
+## F. Precedents
+
+**RoomPlan — computational precedent.** [Apple’s parametric room representation](https://machinelearning.apple.com/research/roomplan) informs the use of semantic room geometry as a design input. The capstone extends that representation toward placement zones and furniture relationships; scanning alone does not describe occupants’ routines or feline needs.
+
+**Hiding-box study — spatial-use precedent.** [van der Leij et al. (2019)](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0223492) investigates hiding opportunities in a shelter setting. It informs the inclusion of retreat spaces, while this project investigates adaptable arrangements in homes rather than the study’s intervention and setting.
+
+**Feline environmental needs — design framework.** [The AAFP/ISFM guidelines](https://journals.sagepub.com/doi/10.1177/1098612X13477537) inform the distinction between resting, retreat, and movement opportunities. This project translates those concerns into adjustable spatial relationships; the guidelines do not validate the prototype’s dimensions.
+
+*These are documented technical and research precedents. The specific precedents analyzed in class still need to be reconciled with the final-review materials.*
+
+## G. Sequence of Steps / Storyboard
+
+**Audience:** people sharing space with indoor cats, with designers or makers supporting customization and fabrication. The proposed experience is a guided interface that combines a room plan, placement zones, adjustable 3D furniture candidates, and check results. The current prototypes use separate Python and Grasshopper tools; the integrated interface is not yet built.
 
 | Step | Person’s action | System response | Current status |
 | --- | --- | --- | --- |
@@ -69,7 +74,7 @@ flowchart TD
 | 5. Adjust | Change a module, relationship, or site parameter. | Regenerate geometry and report implemented checks. | Demonstrated within the Grasshopper experiments. |
 | 6. Make and evaluate | Review a physical mock-up, then observe use and revise. | Feed measurements and findings back into the design. | Planned. AR preview is also a future interface possibility. |
 
-## Proof of concept
+## H. Proof of Concept
 
 ### 01 — Finding space in a scanned room
 
@@ -105,7 +110,7 @@ The cover image compares an earlier six-element arrangement with two new configu
 
 The [site-generator validation record](evidence/site-generator-validation.json) records 15 passing development checks and a successful file reopen. These are archived results, not tests rerun for this documentation release. The original gap inputs are 457.2 mm in each direction; the 300 mm column diameter was not measured. Contact in the split-base arrangement does not resolve its cantilever or prove that it can be built.
 
-## Data, materials, and sensors
+## I. Data
 
 | Input | Role | Provenance and limits |
 | --- | --- | --- |
@@ -130,9 +135,17 @@ Example parameter record, adapted from the project’s existing register:
 
 Domestic scans encode private living arrangements, and their categories can omit or simplify objects important to the occupants. This documentation includes derived diagrams; raw room captures are not included in this initial repository. Future shared datasets should record consent, corrections, and exclusions. The images and settings document one investigation and should not be treated as representative of all homes or cats.
 
-## Precedents and annotated bibliography
+## J. Materials / Sensors
+
+The scanning input comes from a RoomPlan workflow using camera and LiDAR sensing on a supported device. The design experiments use nominal 19.05 mm panels and explicit geometric algorithms for offsets, assembly relationships, and sampled movement checks. Board material, surface grip, fasteners, fabrication tolerances, and connection details still require physical testing. No dedicated animal-tracking sensor system has been implemented. The next prototypes will combine measured site corrections, material samples, and observations of use to revise the computational assumptions.
+
+## K. Research / Bibliography
 
 See [the annotated bibliography](docs/bibliography.md) for four references already present in the project’s parameter register and one newly suggested technical reading. These connect environmental needs, individual mobility, hiding opportunities, landing mechanics, and room representation to the design workflow. The fifth reading still needs author review before being counted toward the course’s requirement of five articles read.
+
+## L. Final Review Slide Deck
+
+The final-review slide-deck link has not yet been supplied.
 
 ## Next semester: Design in Action
 
@@ -147,6 +160,6 @@ See [the annotated bibliography](docs/bibliography.md) for four references alrea
 
 - [Annotated bibliography and precedents](docs/bibliography.md)
 - [Evidence inventory](docs/evidence-inventory.md)
-- [中文內容導覽與提交前待補項目](docs/submission-checklist-zh.md)
+- [Submission requirements audit](docs/submission-checklist.md)
 
 This repository is the project documentation draft. It has not yet been integrated into the course website. The final-review slide-deck link, final title, and additional physical-process media remain to be supplied.
