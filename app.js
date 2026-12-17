@@ -3,9 +3,3 @@ document.querySelectorAll('input[name=width]').forEach(input=>input.addEventList
 const sections=[...document.querySelectorAll('main [id]')].filter(s=>['problem','proposal','experiments','next','references'].includes(s.id));
 if('IntersectionObserver' in window){const observer=new IntersectionObserver(entries=>{for(const entry of entries){if(entry.isIntersecting){document.querySelectorAll('nav a').forEach(a=>{if(a.hash==='#'+entry.target.id)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')})}}},{rootMargin:'-10% 0px -60% 0px'});sections.forEach(s=>observer.observe(s));}
 
-const dialog=document.getElementById('image-dialog');
-function expandImage(src,alt){document.getElementById('expanded-image').src=src;document.getElementById('expanded-image').alt=alt;document.getElementById('dialog-caption').textContent=alt;dialog.showModal();}
-document.querySelectorAll('.image-link,.original-system>a,.gh-figure>a,.supplemental-gh figure>a').forEach(link=>link.addEventListener('click',event=>{if(event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;event.preventDefault();expandImage(link.href,link.querySelector('img').alt)}));
-document.querySelectorAll('.zoom-image').forEach(button=>button.addEventListener('click',()=>expandImage(button.dataset.image,button.dataset.alt)));
-document.getElementById('close-image').addEventListener('click',()=>dialog.close());
-dialog.addEventListener('click',event=>{if(event.target===dialog)dialog.close()});
