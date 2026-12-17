@@ -1,0 +1,601 @@
+{
+  "all_passed": true,
+  "tests": [
+    {
+      "name": "Shape 0 end modes 0/0 solids and count",
+      "passed": true
+    },
+    {
+      "name": "Shape 0 end modes 0/0 face-measured thickness",
+      "passed": true
+    },
+    {
+      "name": "Shape 0 end modes 0/0 cavity depth",
+      "passed": true
+    },
+    {
+      "name": "Shape 0 end modes 0/0 distinct opening outputs",
+      "passed": true
+    },
+    {
+      "name": "Shape 0 end modes 0/0 partition volume identity",
+      "passed": true
+    },
+    {
+      "name": "Shape 0 end modes 0/1 solids and count",
+      "passed": true
+    },
+    {
+      "name": "Shape 0 end modes 0/1 face-measured thickness",
+      "passed": true
+    },
+    {
+      "name": "Shape 0 end modes 0/1 cavity depth",
+      "passed": true
+    },
+    {
+      "name": "Shape 0 end modes 0/1 distinct opening outputs",
+      "passed": true
+    },
+    {
+      "name": "Shape 0 end modes 0/1 partition volume identity",
+      "passed": true
+    },
+    {
+      "name": "Shape 0 end modes 0/2 solids and count",
+      "passed": true
+    },
+    {
+      "name": "Shape 0 end modes 0/2 face-measured thickness",
+      "passed": true
+    },
+    {
+      "name": "Shape 0 end modes 0/2 cavity depth",
+      "passed": true
+    },
+    {
+      "name": "Shape 0 end modes 0/2 distinct opening outputs",
+      "passed": true
+    },
+    {
+      "name": "Shape 0 end modes 0/2 partition volume identity",
+      "passed": true
+    },
+    {
+      "name": "Shape 0 end modes 1/0 solids and count",
+      "passed": true
+    },
+    {
+      "name": "Shape 0 end modes 1/0 face-measured thickness",
+      "passed": true
+    },
+    {
+      "name": "Shape 0 end modes 1/0 cavity depth",
+      "passed": true
+    },
+    {
+      "name": "Shape 0 end modes 1/0 distinct opening outputs",
+      "passed": true
+    },
+    {
+      "name": "Shape 0 end modes 1/0 partition volume identity",
+      "passed": true
+    },
+    {
+      "name": "Shape 0 end modes 1/1 solids and count",
+      "passed": true
+    },
+    {
+      "name": "Shape 0 end modes 1/1 face-measured thickness",
+      "passed": true
+    },
+    {
+      "name": "Shape 0 end modes 1/1 cavity depth",
+      "passed": true
+    },
+    {
+      "name": "Shape 0 end modes 1/1 distinct opening outputs",
+      "passed": true
+    },
+    {
+      "name": "Shape 0 end modes 1/1 partition volume identity",
+      "passed": true
+    },
+    {
+      "name": "Shape 0 end modes 1/2 solids and count",
+      "passed": true
+    },
+    {
+      "name": "Shape 0 end modes 1/2 face-measured thickness",
+      "passed": true
+    },
+    {
+      "name": "Shape 0 end modes 1/2 cavity depth",
+      "passed": true
+    },
+    {
+      "name": "Shape 0 end modes 1/2 distinct opening outputs",
+      "passed": true
+    },
+    {
+      "name": "Shape 0 end modes 1/2 partition volume identity",
+      "passed": true
+    },
+    {
+      "name": "Shape 0 end modes 2/0 solids and count",
+      "passed": true
+    },
+    {
+      "name": "Shape 0 end modes 2/0 face-measured thickness",
+      "passed": true
+    },
+    {
+      "name": "Shape 0 end modes 2/0 cavity depth",
+      "passed": true
+    },
+    {
+      "name": "Shape 0 end modes 2/0 distinct opening outputs",
+      "passed": true
+    },
+    {
+      "name": "Shape 0 end modes 2/0 partition volume identity",
+      "passed": true
+    },
+    {
+      "name": "Shape 0 end modes 2/1 solids and count",
+      "passed": true
+    },
+    {
+      "name": "Shape 0 end modes 2/1 face-measured thickness",
+      "passed": true
+    },
+    {
+      "name": "Shape 0 end modes 2/1 cavity depth",
+      "passed": true
+    },
+    {
+      "name": "Shape 0 end modes 2/1 distinct opening outputs",
+      "passed": true
+    },
+    {
+      "name": "Shape 0 end modes 2/1 partition volume identity",
+      "passed": true
+    },
+    {
+      "name": "Shape 0 end modes 2/2 solids and count",
+      "passed": true
+    },
+    {
+      "name": "Shape 0 end modes 2/2 face-measured thickness",
+      "passed": true
+    },
+    {
+      "name": "Shape 0 end modes 2/2 cavity depth",
+      "passed": true
+    },
+    {
+      "name": "Shape 0 end modes 2/2 distinct opening outputs",
+      "passed": true
+    },
+    {
+      "name": "Shape 0 end modes 2/2 partition volume identity",
+      "passed": true
+    },
+    {
+      "name": "Shape 1 end modes 0/0 solids and count",
+      "passed": true
+    },
+    {
+      "name": "Shape 1 end modes 0/0 face-measured thickness",
+      "passed": true
+    },
+    {
+      "name": "Shape 1 end modes 0/0 cavity depth",
+      "passed": true
+    },
+    {
+      "name": "Shape 1 end modes 0/0 distinct opening outputs",
+      "passed": true
+    },
+    {
+      "name": "Shape 1 end modes 0/0 partition volume identity",
+      "passed": true
+    },
+    {
+      "name": "Shape 1 end modes 0/1 solids and count",
+      "passed": true
+    },
+    {
+      "name": "Shape 1 end modes 0/1 face-measured thickness",
+      "passed": true
+    },
+    {
+      "name": "Shape 1 end modes 0/1 cavity depth",
+      "passed": true
+    },
+    {
+      "name": "Shape 1 end modes 0/1 distinct opening outputs",
+      "passed": true
+    },
+    {
+      "name": "Shape 1 end modes 0/1 partition volume identity",
+      "passed": true
+    },
+    {
+      "name": "Shape 1 end modes 0/2 solids and count",
+      "passed": true
+    },
+    {
+      "name": "Shape 1 end modes 0/2 face-measured thickness",
+      "passed": true
+    },
+    {
+      "name": "Shape 1 end modes 0/2 cavity depth",
+      "passed": true
+    },
+    {
+      "name": "Shape 1 end modes 0/2 distinct opening outputs",
+      "passed": true
+    },
+    {
+      "name": "Shape 1 end modes 0/2 partition volume identity",
+      "passed": true
+    },
+    {
+      "name": "Shape 1 end modes 1/0 solids and count",
+      "passed": true
+    },
+    {
+      "name": "Shape 1 end modes 1/0 face-measured thickness",
+      "passed": true
+    },
+    {
+      "name": "Shape 1 end modes 1/0 cavity depth",
+      "passed": true
+    },
+    {
+      "name": "Shape 1 end modes 1/0 distinct opening outputs",
+      "passed": true
+    },
+    {
+      "name": "Shape 1 end modes 1/0 partition volume identity",
+      "passed": true
+    },
+    {
+      "name": "Shape 1 end modes 1/1 solids and count",
+      "passed": true
+    },
+    {
+      "name": "Shape 1 end modes 1/1 face-measured thickness",
+      "passed": true
+    },
+    {
+      "name": "Shape 1 end modes 1/1 cavity depth",
+      "passed": true
+    },
+    {
+      "name": "Shape 1 end modes 1/1 distinct opening outputs",
+      "passed": true
+    },
+    {
+      "name": "Shape 1 end modes 1/1 partition volume identity",
+      "passed": true
+    },
+    {
+      "name": "Shape 1 end modes 1/2 solids and count",
+      "passed": true
+    },
+    {
+      "name": "Shape 1 end modes 1/2 face-measured thickness",
+      "passed": true
+    },
+    {
+      "name": "Shape 1 end modes 1/2 cavity depth",
+      "passed": true
+    },
+    {
+      "name": "Shape 1 end modes 1/2 distinct opening outputs",
+      "passed": true
+    },
+    {
+      "name": "Shape 1 end modes 1/2 partition volume identity",
+      "passed": true
+    },
+    {
+      "name": "Shape 1 end modes 2/0 solids and count",
+      "passed": true
+    },
+    {
+      "name": "Shape 1 end modes 2/0 face-measured thickness",
+      "passed": true
+    },
+    {
+      "name": "Shape 1 end modes 2/0 cavity depth",
+      "passed": true
+    },
+    {
+      "name": "Shape 1 end modes 2/0 distinct opening outputs",
+      "passed": true
+    },
+    {
+      "name": "Shape 1 end modes 2/0 partition volume identity",
+      "passed": true
+    },
+    {
+      "name": "Shape 1 end modes 2/1 solids and count",
+      "passed": true
+    },
+    {
+      "name": "Shape 1 end modes 2/1 face-measured thickness",
+      "passed": true
+    },
+    {
+      "name": "Shape 1 end modes 2/1 cavity depth",
+      "passed": true
+    },
+    {
+      "name": "Shape 1 end modes 2/1 distinct opening outputs",
+      "passed": true
+    },
+    {
+      "name": "Shape 1 end modes 2/1 partition volume identity",
+      "passed": true
+    },
+    {
+      "name": "Shape 1 end modes 2/2 solids and count",
+      "passed": true
+    },
+    {
+      "name": "Shape 1 end modes 2/2 face-measured thickness",
+      "passed": true
+    },
+    {
+      "name": "Shape 1 end modes 2/2 cavity depth",
+      "passed": true
+    },
+    {
+      "name": "Shape 1 end modes 2/2 distinct opening outputs",
+      "passed": true
+    },
+    {
+      "name": "Shape 1 end modes 2/2 partition volume identity",
+      "passed": true
+    },
+    {
+      "name": "Shape 2 end modes 0/0 solids and count",
+      "passed": true
+    },
+    {
+      "name": "Shape 2 end modes 0/0 face-measured thickness",
+      "passed": true
+    },
+    {
+      "name": "Shape 2 end modes 0/0 cavity depth",
+      "passed": true
+    },
+    {
+      "name": "Shape 2 end modes 0/0 distinct opening outputs",
+      "passed": true
+    },
+    {
+      "name": "Shape 2 end modes 0/0 partition volume identity",
+      "passed": true
+    },
+    {
+      "name": "Shape 2 end modes 0/1 solids and count",
+      "passed": true
+    },
+    {
+      "name": "Shape 2 end modes 0/1 face-measured thickness",
+      "passed": true
+    },
+    {
+      "name": "Shape 2 end modes 0/1 cavity depth",
+      "passed": true
+    },
+    {
+      "name": "Shape 2 end modes 0/1 distinct opening outputs",
+      "passed": true
+    },
+    {
+      "name": "Shape 2 end modes 0/1 partition volume identity",
+      "passed": true
+    },
+    {
+      "name": "Shape 2 end modes 0/2 solids and count",
+      "passed": true
+    },
+    {
+      "name": "Shape 2 end modes 0/2 face-measured thickness",
+      "passed": true
+    },
+    {
+      "name": "Shape 2 end modes 0/2 cavity depth",
+      "passed": true
+    },
+    {
+      "name": "Shape 2 end modes 0/2 distinct opening outputs",
+      "passed": true
+    },
+    {
+      "name": "Shape 2 end modes 0/2 partition volume identity",
+      "passed": true
+    },
+    {
+      "name": "Shape 2 end modes 1/0 solids and count",
+      "passed": true
+    },
+    {
+      "name": "Shape 2 end modes 1/0 face-measured thickness",
+      "passed": true
+    },
+    {
+      "name": "Shape 2 end modes 1/0 cavity depth",
+      "passed": true
+    },
+    {
+      "name": "Shape 2 end modes 1/0 distinct opening outputs",
+      "passed": true
+    },
+    {
+      "name": "Shape 2 end modes 1/0 partition volume identity",
+      "passed": true
+    },
+    {
+      "name": "Shape 2 end modes 1/1 solids and count",
+      "passed": true
+    },
+    {
+      "name": "Shape 2 end modes 1/1 face-measured thickness",
+      "passed": true
+    },
+    {
+      "name": "Shape 2 end modes 1/1 cavity depth",
+      "passed": true
+    },
+    {
+      "name": "Shape 2 end modes 1/1 distinct opening outputs",
+      "passed": true
+    },
+    {
+      "name": "Shape 2 end modes 1/1 partition volume identity",
+      "passed": true
+    },
+    {
+      "name": "Shape 2 end modes 1/2 solids and count",
+      "passed": true
+    },
+    {
+      "name": "Shape 2 end modes 1/2 face-measured thickness",
+      "passed": true
+    },
+    {
+      "name": "Shape 2 end modes 1/2 cavity depth",
+      "passed": true
+    },
+    {
+      "name": "Shape 2 end modes 1/2 distinct opening outputs",
+      "passed": true
+    },
+    {
+      "name": "Shape 2 end modes 1/2 partition volume identity",
+      "passed": true
+    },
+    {
+      "name": "Shape 2 end modes 2/0 solids and count",
+      "passed": true
+    },
+    {
+      "name": "Shape 2 end modes 2/0 face-measured thickness",
+      "passed": true
+    },
+    {
+      "name": "Shape 2 end modes 2/0 cavity depth",
+      "passed": true
+    },
+    {
+      "name": "Shape 2 end modes 2/0 distinct opening outputs",
+      "passed": true
+    },
+    {
+      "name": "Shape 2 end modes 2/0 partition volume identity",
+      "passed": true
+    },
+    {
+      "name": "Shape 2 end modes 2/1 solids and count",
+      "passed": true
+    },
+    {
+      "name": "Shape 2 end modes 2/1 face-measured thickness",
+      "passed": true
+    },
+    {
+      "name": "Shape 2 end modes 2/1 cavity depth",
+      "passed": true
+    },
+    {
+      "name": "Shape 2 end modes 2/1 distinct opening outputs",
+      "passed": true
+    },
+    {
+      "name": "Shape 2 end modes 2/1 partition volume identity",
+      "passed": true
+    },
+    {
+      "name": "Shape 2 end modes 2/2 solids and count",
+      "passed": true
+    },
+    {
+      "name": "Shape 2 end modes 2/2 face-measured thickness",
+      "passed": true
+    },
+    {
+      "name": "Shape 2 end modes 2/2 cavity depth",
+      "passed": true
+    },
+    {
+      "name": "Shape 2 end modes 2/2 distinct opening outputs",
+      "passed": true
+    },
+    {
+      "name": "Shape 2 end modes 2/2 partition volume identity",
+      "passed": true
+    },
+    {
+      "name": "Shape 0 changed dimensions thickness 12.00",
+      "passed": true
+    },
+    {
+      "name": "Shape 0 changed dimensions thickness 19.05",
+      "passed": true
+    },
+    {
+      "name": "Shape 0 changed dimensions thickness 25.00",
+      "passed": true
+    },
+    {
+      "name": "Shape 1 changed dimensions thickness 12.00",
+      "passed": true
+    },
+    {
+      "name": "Shape 1 changed dimensions thickness 19.05",
+      "passed": true
+    },
+    {
+      "name": "Shape 1 changed dimensions thickness 25.00",
+      "passed": true
+    },
+    {
+      "name": "Shape 2 changed dimensions thickness 12.00",
+      "passed": true
+    },
+    {
+      "name": "Shape 2 changed dimensions thickness 19.05",
+      "passed": true
+    },
+    {
+      "name": "Shape 2 changed dimensions thickness 25.00",
+      "passed": true
+    },
+    {
+      "name": "oversized entry rejected",
+      "passed": true
+    },
+    {
+      "name": "offset outside panel rejected",
+      "passed": true
+    },
+    {
+      "name": "collapsed interior rejected",
+      "passed": true
+    },
+    {
+      "name": "insufficient depth rejected",
+      "passed": true
+    },
+    {
+      "name": "Independent group update",
+      "passed": true
+    }
+  ]
+}

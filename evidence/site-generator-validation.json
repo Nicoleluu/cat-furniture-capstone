@@ -1,0 +1,71 @@
+{
+  "all_passed": true,
+  "tests": [
+    {
+      "name": "Two distinct corner configurations",
+      "passed": true
+    },
+    {
+      "name": "Eight and seven elements",
+      "passed": true
+    },
+    {
+      "name": "Different assembly parent graphs",
+      "passed": true
+    },
+    {
+      "name": "Upper assembly turned perpendicular to entry branch",
+      "passed": true
+    },
+    {
+      "name": "Configuration 0 overlap/entry/scene checks",
+      "passed": true
+    },
+    {
+      "name": "Configuration 1 overlap/entry/scene checks",
+      "passed": true
+    },
+    {
+      "name": "test-corner.json insertion and grounded contact",
+      "passed": true
+    },
+    {
+      "name": "test-split.json insertion and grounded contact",
+      "passed": true
+    },
+    {
+      "name": "test-column400.json insertion and grounded contact",
+      "passed": true
+    },
+    {
+      "name": "400 mm assumed column regenerates valid route",
+      "passed": true
+    },
+    {
+      "name": "Column changes entry-wing anchor",
+      "passed": true
+    },
+    {
+      "name": "Column changes upper-wing length",
+      "passed": true
+    },
+    {
+      "name": "Column changes upper-wing relative placement",
+      "passed": true
+    },
+    {
+      "name": "Single split configuration shows seven elements",
+      "passed": true
+    },
+    {
+      "name": "No runtime errors",
+      "passed": true
+    }
+  ],
+  "saved": {
+    "gh": true,
+    "ghx": true
+  },
+  "reopened": true,
+  "reopened_status": "2 ACCEPTED / 0 UNRESOLVED / ASSUMED COLUMN"
+}

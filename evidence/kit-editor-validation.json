@@ -1,0 +1,85 @@
+{
+  "all_passed": true,
+  "tests": [
+    {
+      "name": "Five original elements remain live",
+      "passed": true
+    },
+    {
+      "name": "Original triangle route preserved",
+      "passed": true
+    },
+    {
+      "name": "Enable sixth slot without editing code",
+      "passed": true
+    },
+    {
+      "name": "New part inherits selected support height",
+      "passed": true
+    },
+    {
+      "name": "Seventh part attaches to added sixth part",
+      "passed": true
+    },
+    {
+      "name": "New descendant follows height edit",
+      "passed": true
+    },
+    {
+      "name": "Repeated element type with distinct IDs",
+      "passed": true
+    },
+    {
+      "name": "Repeated cylinder has independent diameter",
+      "passed": true
+    },
+    {
+      "name": "Reparent through dropdown regenerates world position and Z",
+      "passed": true
+    },
+    {
+      "name": "Disable leaf removes only that part",
+      "passed": true
+    },
+    {
+      "name": "Enabled descendants of disabled parent are rejected",
+      "passed": true
+    },
+    {
+      "name": "Parent cycle rejected",
+      "passed": true
+    },
+    {
+      "name": "Duplicate IDs rejected even in disabled slots",
+      "passed": true
+    },
+    {
+      "name": "Added overlapping element rejected",
+      "passed": true
+    },
+    {
+      "name": "Unsupported added element rejected",
+      "passed": true
+    },
+    {
+      "name": "Empty kit is an explicit supported state",
+      "passed": true
+    },
+    {
+      "name": "Ninth connected slot accepted without changing assembler",
+      "passed": true
+    },
+    {
+      "name": "Child may be listed before parent",
+      "passed": true
+    },
+    {
+      "name": "Self-parent loop rejected",
+      "passed": true
+    },
+    {
+      "name": "Default live geometry and entry restored",
+      "passed": true
+    }
+  ]
+}
