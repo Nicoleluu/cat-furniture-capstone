@@ -31,3 +31,8 @@ The website uses Inter and the presentation colors: #28242D, #E9D591, #2B3F59, #
 ## Website visual coverage — December 17, 2026
 
 All 41 visible image items from review slides 1–15 are embedded in their corresponding website sections. The original system diagram is included as an expandable image. The six storyboard panels are simultaneously visible in a grid. Slide 11 includes all eight images and its three stages. Grasshopper input and checking screenshots appear beside the corresponding experiments. Slide 16 (closing thank-you image) is intentionally excluded. Asset provenance is recorded in `deck-image-inventory.json`.
+
+
+### Follow-up layout revision
+
+At the author’s request, the pet-furniture matrix was removed from the website. The customizable-furniture matrix now includes the supplied Pickawood image. The panel-shell definition is displayed as three separate SVG viewports (Box, Triangle, Pentagon), excluding the unused white canvas. The full-definition link was removed.
